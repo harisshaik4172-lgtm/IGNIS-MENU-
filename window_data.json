@@ -1,0 +1,14 @@
+{
+  "localStorage": {
+    "_digital_menu": "1",
+    "currency_option": "{\"currencyIsocode\":\"\",\"decimalDigits\":0,\"decimalSeparator\":\"\",\"denominations\":null,\"symbol\":\"\",\"thousandSeparator\":\"\"}",
+    "_table": "2",
+    "_theme_mode": "1",
+    "_store_id": "551",
+    "country_phone_code": "+91",
+    "_is_old_version": "false",
+    "mt": "null",
+    "pos_version": "1.1.29"
+  },
+  "sessionStorage": {}
+}

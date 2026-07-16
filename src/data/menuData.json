@@ -1,0 +1,3465 @@
+{
+  "venue": {
+    "name": "IGNIS",
+    "tagline": "Where Fire Meets Legacy",
+    "location": "Hyderabad",
+    "sections": [
+      "Kitchen",
+      "Brewery",
+      "Nightlife"
+    ]
+  },
+  "categories": [
+    {
+      "id": "food",
+      "name": "Food",
+      "icon": "Utensils",
+      "subcategories": [
+        {
+          "name": "Tandoor",
+          "items": [
+            {
+              "id": "214634",
+              "name": "Amarillo Chicken Tikka",
+              "price": 632.5,
+              "description": "Prepared with Mexican Chilli, Garlic Yoghurt, Tomato Pico Salsa. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214647",
+              "name": "Burrah Lamb Chop",
+              "price": 1644.5,
+              "description": "Prepared with New Zealand Chop, Butter, Ginger, Scallion Dip. Premium cuts marinated overnight in aromatic spices and slow-cooked in the tandoor, served with a house-crafted dip.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214683",
+              "name": "Butter Chicken",
+              "price": 819.5,
+              "description": "Prepared with Lucknowi Khamiri Naan. A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214635",
+              "name": "Chipotle Tandoori Tikka",
+              "price": 632.5,
+              "description": "Prepared with Chipotle, Fresh Red Chilli, Dips. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214620",
+              "name": "Ghost Chilli Mushroom Kebab",
+              "price": 495,
+              "description": "Prepared with Stuffed, Tabbouleh Salad. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214619",
+              "name": "Harissa Paneer Tikka",
+              "price": 544.5,
+              "description": "Prepared with African Spice Marination, Hot Mango Chilli Salsa. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214643",
+              "name": "Irani Chicken Tikka",
+              "price": 632.5,
+              "description": "Prepared with Tender Chicken, Yellow Chilli Marination. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214636",
+              "name": "Kasturi Murgh Tikka",
+              "price": 632.5,
+              "description": "Prepared with Egg Wash, Cream, Cashew. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214627",
+              "name": "Matar Ki Tikki",
+              "price": 522.5,
+              "description": "Prepared with Green Pea, Potato, Bell Pepper, Crumbed. A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214687",
+              "name": "Roomali Roti",
+              "price": 126.5,
+              "description": "A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214649",
+              "name": "Sambal Fish Tikka",
+              "price": 819.5,
+              "description": "Sole Fish, Coconut Milk, Greek Curd, Malaysian Sambal, Thai Chilli",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214623",
+              "name": "Soya Burrah",
+              "price": 522.5,
+              "description": "Prepared with Stuffed, Blackened Spices. A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214618",
+              "name": "Tajin Dahi Kebab",
+              "price": 544.5,
+              "description": "Prepared with Habanero Chilli Beetroot Relish. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214571",
+              "name": "Tandoori Delight- Non Vegetarian",
+              "price": 1644.5,
+              "description": "Chicken Tikka Black Pepper, Malai Tikka, Mutton Seekh Kebab, Fish Tikka",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214570",
+              "name": "Tandoori Delight- Vegetarian",
+              "price": 1424.5,
+              "description": "Prepared with Paneer Tikka, Dahi Kebab, Tandoori Ananas, Soya Burrah. A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214650",
+              "name": "Thecha Fish tikka",
+              "price": 819.5,
+              "description": "Prepared with Habanero, Olive Oil Tapenade, Lime Coriander. A slow-marinated delicacy cooked to perfection in our clay tandoor, delivering smoky, charred flavours with every bite.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214653",
+              "name": "Aleppo Tandoori Prawn",
+              "price": 819.5,
+              "description": "Prepared with Turkish Chilli, Cumin, Red Chilli, Brunt Chilli, Aioli Dip. A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "236471",
+              "name": "Butter Garlic Soft Shell Crab",
+              "price": 995,
+              "description": "Prepared with Delicate crab in buttery chilli garlic. A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "260489",
+              "name": "Fried Coriander Cheese Panner",
+              "price": 635,
+              "description": "Prepared with MALAI PANNER , CORINDER , CHILLI & MELTING CHEESE. A signature tandoor creation, marinated in house spices and roasted to a perfect char — bold flavours, timeless technique.",
+              "tags": [
+                "Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Asian",
+          "items": [
+            {
+              "id": "214654",
+              "name": "Bacon wrapped Prawn",
+              "price": 874.5,
+              "description": "Prepared with Minced Prawn, Crunchy Pork Bacon, Asian Glaze. Plump prawns prepared in the Asian tradition, balanced with aromatic aromatics and a glossy finishing glaze.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214562",
+              "name": "Bamboo Basket- Non Vegetarian",
+              "price": 1864.5,
+              "description": "Chicken Chilli Oil, Crunchy Chicken Sui Mai, Thai Prawn Har Gaw & Chicken Basil",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214561",
+              "name": "Bamboo Basket- Vegetarian",
+              "price": 1644.5,
+              "description": "Cantonese Vegetable, Cheese & Chilli Oil, Mushroom Cream Cheese & Cream Cheese Edamame",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214578",
+              "name": "Beijing seafood",
+              "price": 544.5,
+              "description": "Prepared with Seasonal Seafood, Egg Ribbons. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214662",
+              "name": "Black Pepper",
+              "price": 0,
+              "description": "Prepared with Water Chestnut, Corn, Vegetables. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214625",
+              "name": "Bullet Chilli Paneer",
+              "price": 544.5,
+              "description": "Prepared with Fried Paneer, Bell Pepper, Onion, Homemade Sauce. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214606",
+              "name": "Cantonese Vegetable",
+              "price": 544.5,
+              "description": "Prepared with Assorted Root Vegetables. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214607",
+              "name": "Cheese & Chilli Oil",
+              "price": 544.5,
+              "description": "Prepared with Cream Cheese, Water Chestnut. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214611",
+              "name": "Chicken Basil",
+              "price": 654.5,
+              "description": "Prepared with Minced Chicken, Chilli Oil. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214610",
+              "name": "Chicken Chilli Oil",
+              "price": 654.5,
+              "description": "Prepared with Minced Chicken, Water Chestnut. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214668",
+              "name": "Chicken Thai Yellow Curry With Jasmine Rice",
+              "price": 709.5,
+              "description": "Prepared with Kaffir Lime, Cocomilk, Fresh Chilli, Basil. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214669",
+              "name": "Chilli Basil Fish With Veg Fried Rice",
+              "price": 819.5,
+              "description": "Prepared with Bird Eye Chilli, Oyster Sauce. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214629",
+              "name": "Chongqing Vegetable",
+              "price": 544.5,
+              "description": "Prepared with Assorted Vegetables, Dry Chilli, Sliced Ginger. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214628",
+              "name": "Crispy Corn",
+              "price": 522.5,
+              "description": "Prepared with Red & Yellow Peppers, Spring Onion. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214612",
+              "name": "Crunchy Chicken Sui Mai",
+              "price": 654.5,
+              "description": "Prepared with Minced Chicken, Water Chestnut. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214665",
+              "name": "Edamame In Butter Garlic With Garlic Fried Rice",
+              "price": 632.5,
+              "description": "Prepared with Pak Choi, Green Beans, Broccoli. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214555",
+              "name": "Fried Rice",
+              "price": 385,
+              "description": "Prepared with Asian Flavored Rice. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214661",
+              "name": "Hot Chilli Basil",
+              "price": 0,
+              "description": "Prepared with Assorted Vegetables, Chilli, Basil. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214624",
+              "name": "Lotus Steam",
+              "price": 522.5,
+              "description": "Prepared with Honey Chilli Sauce, Sesame. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214664",
+              "name": "Mapo Silken Tofu & Mushroom With Veg Fried Rice",
+              "price": 632.5,
+              "description": "Prepared with Chilli Bean, Soy, Brown Garlic. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214608",
+              "name": "Mushroom Cream Cheese",
+              "price": 544.5,
+              "description": "Prepared with Mushroom, Cream Cheese, Mild Spicy. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214672",
+              "name": "Noodle",
+              "price": 385,
+              "description": "Prepared with Hakka/ Chilli Garlic/ Chilli Basil. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214670",
+              "name": "Prawn Thai Red Curry With Jasmine Rice",
+              "price": 852.5,
+              "description": "Prepared with Kaffir Lime, Cocomilk, Fresh Chilli, Basil. Plump prawns prepared in the Asian tradition, balanced with aromatic aromatics and a glossy finishing glaze.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214642",
+              "name": "Sambal Blaze Chicken",
+              "price": 632.5,
+              "description": "Prepared with Asian Style Chicken, Fiery Sambal Chilli Sauce. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214613",
+              "name": "Shanghai chicken",
+              "price": 654.5,
+              "description": "Prepared with Juicy Chicken, Pan Fried. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214637",
+              "name": "Sizzling Pan Chicken",
+              "price": 654.5,
+              "description": "Prepared with Pak Choi, Homemade Hot Sauce. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214667",
+              "name": "Sliced Chicken Hong Kong With Jasmine Rice",
+              "price": 709.5,
+              "description": "Prepared with Bell Pepper, Sliced Onion. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214666",
+              "name": "Thai Cashew Chicken With Veg Fried Rice",
+              "price": 709.5,
+              "description": "Prepared with Crispy Chilli Oil. A classic Asian chicken preparation bursting with umami depth, crafted with wok-fired technique and premium sauces.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214614",
+              "name": "Thai Prawn Har Gaw",
+              "price": 654.5,
+              "description": "Prepared with Prawns Serve With Thai Flavour. Plump prawns prepared in the Asian tradition, balanced with aromatic aromatics and a glossy finishing glaze.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214576",
+              "name": "Tom yam soup",
+              "price": 357.5,
+              "description": "Tangy Hot & Sour Broth, Asian Vegetable, Galangal, Lemon Grass",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214609",
+              "name": "Truffle Edamame",
+              "price": 544.5,
+              "description": "Prepared with Minced Edamame, Truffle Flavoured. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214586",
+              "name": "Umami Greens",
+              "price": 434.5,
+              "description": "Dehydrated & Crispy Mushroom, Baby Spinach, Sesame Goma Dressing",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214663",
+              "name": "Veg Thai Green Curry With Jasmine Rice",
+              "price": 654.5,
+              "description": "Prepared with Kaffir Lime, Cocomilk, Fresh Chilli, Basil. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "260084",
+              "name": "ASPARAGUS TRUFFLE CHEESE ROLL",
+              "price": 490,
+              "description": "Prepared with TENDER ASPARAGUS, TRUFFLE OIL , CHEESE & HINT OF CHILLI OIL. An authentic Asian delicacy crafted by our skilled kitchen, balancing bold aromatics with clean, precise flavours.",
+              "tags": [
+                "Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bakery",
+          "items": [
+            {
+              "id": "214699",
+              "name": "Thai Rice Pudding",
+              "price": 544.5,
+              "description": "Prepared with Coconut Ice Cream. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214701",
+              "name": "Tiramisu On Ice",
+              "price": 632.5,
+              "description": "Prepared with Mascarpone Cream, Cocoa, Coffee. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": []
+            },
+            {
+              "id": "214702",
+              "name": "Warm Brownie with Ice Cream",
+              "price": 599.5,
+              "description": "Prepared with Nuts, Vanilla Ice Cream, Walnut. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": []
+            },
+            {
+              "id": "214700",
+              "name": "Matcha Ras Malai Tres Leches",
+              "price": 632.5,
+              "description": "Prepared with Green Tea Foam. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": []
+            },
+            {
+              "id": "214697",
+              "name": "Kataifi Ice Cream",
+              "price": 599.5,
+              "description": "Prepared with Parlines'n cream ice cream, Pistachio Crèma. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "225677",
+              "name": "Chocolate Cake (500GM)",
+              "price": 950,
+              "description": "A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214696",
+              "name": "20 Layer Chocolate Cake",
+              "price": 852.5,
+              "description": "Prepared with Belgian Milk Chocolate. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214698",
+              "name": "Mont Blanc Black Forest",
+              "price": 544.5,
+              "description": "Prepared with Cherries, Crèma, Ganache, Vanilla Ice Cream. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "European",
+          "items": [
+            {
+              "id": "224670",
+              "name": "BBQ Wings",
+              "price": 475,
+              "description": "Prepared with served with Smoky BBQ dip. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214660",
+              "name": "Cajun Cream Prawn Spaghetti",
+              "price": 742.5,
+              "description": "Prepared with Sliced Grilled Chicken, Prawn. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214587",
+              "name": "Ceaser",
+              "price": 434.5,
+              "description": "Prepared with |Romain Lettuce, Ice Berg Lettuce, Olive, Croutons. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214641",
+              "name": "Chicken & Quinoa Pops",
+              "price": 632.5,
+              "description": "Prepared with Minced Chicken, Cheese, Quinoa Crust. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214580",
+              "name": "Chicken Galouti",
+              "price": 467.5,
+              "description": "Prepared with Onion, Green Chili, Chili Curry Spread. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214659",
+              "name": "Chicken Ragu Pappardelle",
+              "price": 687.5,
+              "description": "Prepared with Minced Chicken, Tomato Basil Sauce, Parmesan cheese. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214568",
+              "name": "Chicken Wings- 16 Pcs",
+              "price": 1534.5,
+              "description": "Bbq Sauce,Hot Wings, Mango Habanero, Garlic Parmesan ,Corn On Cobb,Crudites, Dips",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214622",
+              "name": "Chickpea Falafel",
+              "price": 522.5,
+              "description": "Prepared with Lime Tahini, Chilli Tomato Relish, Pita Bread. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "215319",
+              "name": "Chilli Con Carne Nachos",
+              "price": 544.5,
+              "description": "Minced Lamb, Beans, Queso Sauce, Hot Sauce, Spring Onion, Chillies.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215321",
+              "name": "Coconut Lime Chicken",
+              "price": 434.5,
+              "description": "Prepared with Hot Sriracha, Avocado. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214558",
+              "name": "Crispy Platter Non-Vegetarian",
+              "price": 1424.5,
+              "description": "Crispy Chicken Fingers, Chicken Nuggets, Fish Finger,  French Fries,Assorted Dips",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214557",
+              "name": "Crispy Platter Vegetarian",
+              "price": 929.5,
+              "description": "French Fries, Onion Rings, Zucchini Fries,Panner Pop Corn,French Fries, Assorted Dips",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214657",
+              "name": "Four Cheese",
+              "price": 632.5,
+              "description": "Prepared with Spinach, Cream, Oregano Chilli Seasoning. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "225641",
+              "name": "French Fries",
+              "price": 0,
+              "description": "Classic crispy French Fries with options of classic Salted, \nspicy peri peri and flavorful truffle",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "224673",
+              "name": "Garlic Parmesan Wings",
+              "price": 475,
+              "description": "Prepared with served with spicy dip. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214588",
+              "name": "Grainy Mustard Chicken",
+              "price": 533.5,
+              "description": "Mixed Leaves, Corn, Green Beans, Red Cabbage, Sliced Carrots, Soaked Raisins",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214694",
+              "name": "Grilled Chicken Breast",
+              "price": 709.5,
+              "description": "Prepared with Classic Marination, Potato Mash, Sauté Veg, Peppercorn Jus. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "224672",
+              "name": "Hot Wings",
+              "price": 475,
+              "description": "Prepared with Served with fiery hot dip. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215317",
+              "name": "Kimchi Fried Chicken Nachos",
+              "price": 467.5,
+              "description": "Prepared with Cheese sauce, hot sauce, spring onion. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214616",
+              "name": "Korean Cream Cheese Bun",
+              "price": 489.5,
+              "description": "Prepared with Peri Peri Cheese, Garlic Butter. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "224675",
+              "name": "Mango Habanero Wings",
+              "price": 495,
+              "description": "Prepared with served with habanero dip. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214579",
+              "name": "Mexican Corn Avocado",
+              "price": 434.5,
+              "description": "Prepared with Harred Corn, Cream Cheese, Pickle, Potato Wafers. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214574",
+              "name": "Minestrone",
+              "price": 357.5,
+              "description": "Prepared with Garden Fresh Vegetables, Beans, Pasta. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214630",
+              "name": "Mushroom Cheese Fritters",
+              "price": 544.5,
+              "description": "Prepared with Gruyere Cheese & Mushroom Mixture, Chipotle Dip. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "215318",
+              "name": "Mutton Bheja Fry",
+              "price": 522.5,
+              "description": "Prepared with Hyderabadi Spiced mutton brain on toast. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214693",
+              "name": "Paprika Confit Chicken Leg",
+              "price": 709.5,
+              "description": "Soft Chicken Leg, Barley Risotto, Sauté Veg, Lemon Chilli Jus",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214655",
+              "name": "Pesto Mac & Cheese",
+              "price": 599.5,
+              "description": "Prepared with Mozzarella, Fresh Soft Chilli. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214585",
+              "name": "Pesto Quinoa",
+              "price": 434.5,
+              "description": "Prepared with Burrata, Roasted Vegetable, Arugula, Chickpea. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "215322",
+              "name": "Pulled Truffle Lamb",
+              "price": 467.5,
+              "description": "Prepared with Brown gravy jus. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215320",
+              "name": "Raw Mango",
+              "price": 412.5,
+              "description": "Prepared with Mashed Beans, Pico, Avocado, Sriracha, Sweet Chilly. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214695",
+              "name": "Red Harissa Grilled Fish",
+              "price": 819.5,
+              "description": "Prepared with Bean Rice, Sauté Broccoli, Lemon Saffron Sauce. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215316",
+              "name": "Refried Bean Nachos",
+              "price": 434.5,
+              "description": "Prepared with Black Beans, Queso Sauce, Hot Sauce, Guac, Sour Cream. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214658",
+              "name": "Rigatoni Spicy Vodka",
+              "price": 687.5,
+              "description": "Prepared with Rigatoni, Smoked Chicken, Spicy Tomato Sauce. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214648",
+              "name": "Roasted Almond Fish",
+              "price": 819.5,
+              "description": "Prepared with Tabouleh, Emulsified Butter. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214573",
+              "name": "Rustic mushroom veloute",
+              "price": 357.5,
+              "description": "Prepared with Wild mushroom, Cream, Truffle oil. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214566",
+              "name": "South West Cheese Fondue - Non vegetarian",
+              "price": 1094.5,
+              "description": "Grilled Chicken, Sausage, Crispy Crostini, Crispy Potato, Crudites",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214565",
+              "name": "South West Cheese Fondue - Vegetarian",
+              "price": 984.5,
+              "description": "Crispy Potato, Broccoli, Crispy Crostini, Garlic Mushroom, Crudites",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214615",
+              "name": "Spice Rubbed Corn Ribs",
+              "price": 467.5,
+              "description": "Prepared with Popcorn & Cream Cheese Sauce. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214621",
+              "name": "Spinach Spanakopita",
+              "price": 544.5,
+              "description": "Prepared with Crunchy Phyllo, Spinach, Feta Cheese. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214656",
+              "name": "Tomato Marinara",
+              "price": 599.5,
+              "description": "Prepared with Rigatoni, Basil, Garlic Powder, Parmesan. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "260380",
+              "name": "Gambas Ajio Con Mantequilla",
+              "price": 820,
+              "description": "SPANISH TAPAS , BUTTER GARLIC PRAWNS , SOUR DOUGH GARLIC BREAD",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "261326",
+              "name": "Cheesey Corn Bake",
+              "price": 490,
+              "description": "Prepared with Sweet Corn Kernels , Creamy ,Cheese Sauce , Peri Peri Nachos. A refined European plate crafted with classical techniques, featuring premium ingredients and elegant plating.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Indian",
+          "items": [
+            {
+              "id": "214683",
+              "name": "Butter Chicken",
+              "price": 819.5,
+              "description": "Prepared with Lucknowi Khamiri Naan. A timeless Indian classic simmered in a velvety tomato-butter sauce, infused with warming spices and finished with cream.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214681",
+              "name": "Chicken Keema Kulcha",
+              "price": 819.5,
+              "description": "Prepared with Chilli Butter, Curry Jus, Chimichurri Chutney. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214682",
+              "name": "Chicken Tikka Masala",
+              "price": 819.5,
+              "description": "Prepared with Chilli Garlic Paratha. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214688",
+              "name": "Chilli Garlic Maska Pav",
+              "price": 159.5,
+              "description": "An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "215315",
+              "name": "Dakshin Seafood",
+              "price": 2194.5,
+              "description": "Karavepalli Fish, Netile Fish Fry, Tawa Prawns, Gongora Royyala Vepudu",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214675",
+              "name": "Dal Makhani",
+              "price": 654.5,
+              "description": "Prepared with Cheese Cream Foam, Baby Garlic Naan. A timeless Indian classic simmered in a velvety tomato-butter sauce, infused with warming spices and finished with cream.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214575",
+              "name": "Dal nariyal ka shorba",
+              "price": 357.5,
+              "description": "Prepared with Chena Dal, Coconut, Indian Spices. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214673",
+              "name": "Double Cheese Kulcha",
+              "price": 632.5,
+              "description": "Prepared with White Butter, Pindi Channa. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214680",
+              "name": "Ghee Roast Chicken Seekh Kebab",
+              "price": 819.5,
+              "description": "Prepared with Soft Kebab,Mangalorean Spices,Roomali Roti. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214691",
+              "name": "Ghee Steam Rice",
+              "price": 379.5,
+              "description": "Slow-cooked in the dum style, layering fragrant basmati with richly spiced premium ingredients for an indulgent, aromatic experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214652",
+              "name": "Gongora Royyala Vepudu",
+              "price": 819.5,
+              "description": "Prepared with Shrimp, Tangy & Spicy Gongura Paste. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "231153",
+              "name": "Gongura Mamsam Vepudu",
+              "price": 695,
+              "description": "Prepared with Mutton toss in tangy gongura paste. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214631",
+              "name": "Gongura Mushroom",
+              "price": 522.5,
+              "description": "Prepared with Tender Mushroom, Tangy & Spicy Gongura. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214677",
+              "name": "Kadhai Paneer",
+              "price": 742.5,
+              "description": "Prepared with Chilli Garlic Paratha. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214651",
+              "name": "Karivepalli fish fry",
+              "price": 819.5,
+              "description": "Prepared with Sole Fish, Crry Leaf Maranated. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "219426",
+              "name": "Kosta Royyala Kura",
+              "price": 874.5,
+              "description": "Prepared with Spicy shrimp, coconut & steam rice. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214679",
+              "name": "Malai Egg Curry",
+              "price": 709.5,
+              "description": "Prepared with Steamed Tingmo Bun Bread. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": []
+            },
+            {
+              "id": "214632",
+              "name": "Mangalorean Paneer",
+              "price": 544.5,
+              "description": "Prepared with Tawa Fry, Ghee Roast Masala. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214583",
+              "name": "Moradabadi Dal",
+              "price": 412.5,
+              "description": "Prepared with Chilli Thecha, Garlic Chutney, Mathri Crisp. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214577",
+              "name": "Mutton Marag",
+              "price": 489.5,
+              "description": "Prepared with Slow Cook Tender Mutton, Aromatic Spices. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214646",
+              "name": "Mutton Pepper Fry",
+              "price": 764.5,
+              "description": "Prepared with Tender Mutton, Cracked Pepper, South Indian Spices. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214686",
+              "name": "Mutton Pulao",
+              "price": 874.5,
+              "description": "Prepared with Tender Mutton, Basmati Rice. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214689",
+              "name": "Naan",
+              "price": 192.5,
+              "description": "An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214556",
+              "name": "Nibbles",
+              "price": 654.5,
+              "description": "Masala Peanut, Chilli Garlic Channa Chaat, Boiled Peanut Masala",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214678",
+              "name": "Old Delhi Paneer Butter Masala",
+              "price": 742.5,
+              "description": "Prepared with Lucknowi Khamiri Naan. A timeless Indian classic simmered in a velvety tomato-butter sauce, infused with warming spices and finished with cream.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214690",
+              "name": "Paratha",
+              "price": 192.5,
+              "description": "An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214685",
+              "name": "Prawns Allepy",
+              "price": 874.5,
+              "description": "Prepared with Spiced Mango Curry, Jasmine Rice. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214692",
+              "name": "Raita",
+              "price": 149,
+              "description": "An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214676",
+              "name": "Shrooms Dolma",
+              "price": 654.5,
+              "description": "Prepared with Cashew Nut Curry, Pickled Chilli, Jalapeno Paratha. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214584",
+              "name": "Spinach Kale Chat",
+              "price": 434.5,
+              "description": "Yoghurt, Bird Eye Chilli, Sev, Pomegranate, Red Onion, Okra Chips",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214671",
+              "name": "Steam Rice",
+              "price": 379.5,
+              "description": "Prepared with Steam Basmati Or Jasmine. Slow-cooked in the dum style, layering fragrant basmati with richly spiced premium ingredients for an indulgent, aromatic experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "219425",
+              "name": "Telangana Kodi Kura",
+              "price": 819.5,
+              "description": "Prepared with Spicy chicken curry and bagara rice. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "219427",
+              "name": "Telangana Mutton Curry",
+              "price": 874.5,
+              "description": "Prepared with Spicy mutton with bagara rice.. An authentic Indian preparation rooted in culinary tradition — rich, aromatic, and crafted with premium, hand-selected spices.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "260299",
+              "name": "Avacado & Sweet Potato Chaat",
+              "price": 350,
+              "description": "CRUNCHEY PAPDI , GUACAMOLE , MASCARPONE YOUGHART & TAMARIND CHUTNEY",
+              "tags": [
+                "Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sushi",
+          "items": [
+            {
+              "id": "214603",
+              "name": "Yuzu Teriyaki Chicken",
+              "price": 621.5,
+              "description": "Prepared with Japanese Fried Chicken, Teriyaki Sauce. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214599",
+              "name": "Asparagus Tempura",
+              "price": 544.5,
+              "description": "Prepared with Crunchy Asparagus, Cheese. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214605",
+              "name": "California crab stick",
+              "price": 621.5,
+              "description": "Prepared with Crab Stick, Avocado. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214598",
+              "name": "Caterpillar Avocado",
+              "price": 544.5,
+              "description": "Prepared with Signature Roll, Avocado, Cheese. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214600",
+              "name": "Goma Crispy Mushroom",
+              "price": 544.5,
+              "description": "Prepared with Shitake Mushroom, Goma Mayo. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214602",
+              "name": "Peri Peri Prawn Tempura",
+              "price": 621.5,
+              "description": "Prepared with Tempura Prawns, Spicy Mayo. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214560",
+              "name": "Samurai- Sushi Non-Vegetarian",
+              "price": 1974.5,
+              "description": "Peri Peri Prawn Tempura, Yuzu Teriyaki Chicken, Spicy Salmon Aburi & California Crab Stick",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214559",
+              "name": "Samurai- Sushi Vegetarian",
+              "price": 1754.5,
+              "description": "Caterpillar Avocado, Asparagus Tempura, Gomae Crispy Mushroom, Veg California",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214604",
+              "name": "Spicy Salmon Aburi",
+              "price": 621.5,
+              "description": "Prepared with Traditional Japanese Smokey Salmon Roll. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214601",
+              "name": "Veggie California",
+              "price": 544.5,
+              "description": "Prepared with Asparagus, Takuan, Avocado, Imp Cucumber. Meticulously prepared by our sushi master using premium-grade ingredients — each piece a harmony of texture and subtle flavour.",
+              "tags": [
+                "Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pizza",
+          "items": [
+            {
+              "id": "214591",
+              "name": "Moment of Truffle",
+              "price": 654.5,
+              "description": "Prepared with Cheese Sauce, Fresh Fungi, Mozzarella. Wood-fired to a crisp, blistered perfection, topped with carefully selected premium ingredients for a refined Italian experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214592",
+              "name": "Paneer Tikka pizza",
+              "price": 654.5,
+              "description": "Prepared with Marinara Sauce, Bell Pepper, Onion, Chillies, Mozzarella. Wood-fired to a crisp, blistered perfection, topped with carefully selected premium ingredients for a refined Italian experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214596",
+              "name": "Bolognaise",
+              "price": 764.5,
+              "description": "Prepared with Goat Mince, Spicy Marinara, Onion, Mozzarella, Basil. Wood-fired to a crisp, blistered perfection, topped with carefully selected premium ingredients for a refined Italian experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214593",
+              "name": "Veggie Favourite",
+              "price": 654.5,
+              "description": "Pelati, Olive, Onion, Bell Pepper, Corn, Broccoli, Mozzarella",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214595",
+              "name": "Chicken Seekh Kebab Pizza",
+              "price": 742.5,
+              "description": "Prepared with Spicy Marinara, Green Chilli, Onion, Bell Pepper, Mozzarella. Wood-fired to a crisp, blistered perfection, topped with carefully selected premium ingredients for a refined Italian experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214594",
+              "name": "Jalapeno Chicken",
+              "price": 742.5,
+              "description": "Pelati, Smoked Chicken, Soft Onion, Corn, Red Jalapeno, Mozzarella",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214597",
+              "name": "Loaded Pepperoni",
+              "price": 874.5,
+              "description": "Prepared with Marinara, Chicken Pepparoni,Mozzarella. Wood-fired to a crisp, blistered perfection, topped with carefully selected premium ingredients for a refined Italian experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214590",
+              "name": "Miss Margherita",
+              "price": 654.5,
+              "description": "Prepared with Marinara, Basil, Mozzarella. Wood-fired to a crisp, blistered perfection, topped with carefully selected premium ingredients for a refined Italian experience.",
+              "tags": [
+                "Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Turkish",
+          "items": [
+            {
+              "id": "216886",
+              "name": "Turkish Wings",
+              "price": 544.5,
+              "description": "Prepared with served with garlic toum. Inspired by the vibrant flavours of Turkey, this dish brings together heritage spices, charred proteins, and bold Mediterranean notes.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214569",
+              "name": "Turkish Kebab Platter",
+              "price": 2194.5,
+              "description": "Chicken Adana, Chicken Shish, Lamb Adana, Thecha Fish Tikka,Crudited, Dips",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214572",
+              "name": "Arabic- Whole Rotisserie Chicken",
+              "price": 1314.5,
+              "description": "Prepared with Hummus, Chilly Tomato, Saffron Rice. Inspired by the vibrant flavours of Turkey, this dish brings together heritage spices, charred proteins, and bold Mediterranean notes.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bar",
+          "items": [
+            {
+              "id": "214794",
+              "name": "Aberfeldy",
+              "price": 649,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214808",
+              "name": "Absolut Blue",
+              "price": 449,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214744",
+              "name": "Aerated Beverage",
+              "price": 149,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214768",
+              "name": "Amaro",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214770",
+              "name": "Aperol",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215803",
+              "name": "Aperol Spritz",
+              "price": 899,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215828",
+              "name": "B - 52",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "236092",
+              "name": "BELVEDERE SMOGORY FOREST",
+              "price": 850,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "229609",
+              "name": "BELVEDERE VODKA",
+              "price": 749,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214782",
+              "name": "Bacardi Ocho 8",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214783",
+              "name": "Bacardi White Rum",
+              "price": 399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214766",
+              "name": "Baileys Original",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215825",
+              "name": "Blue Hills Ice Tea",
+              "price": 1099,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240761",
+              "name": "Bond",
+              "price": 999,
+              "description": "Smoked J.W. Blonde, Smoked Lavender Sauce\n.....,\nTaste Notes - Smoky & Fresh & Sweety",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214745",
+              "name": "Bottled Water",
+              "price": 99,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215826",
+              "name": "Bourbon Iced Tea",
+              "price": 1299,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214724",
+              "name": "Breezer",
+              "price": 449,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214818",
+              "name": "Bush Ballad Sauvignon Blanc",
+              "price": 1299,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214811",
+              "name": "Bush Ballad Shiraz",
+              "price": 1299,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214769",
+              "name": "Campari",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214743",
+              "name": "Caned Juice",
+              "price": 149,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "241108",
+              "name": "Caramel Connection",
+              "price": 449,
+              "description": "Passion Fruit Puree, Salted Caramel Syrup, Fresh Orange Juice \nTasting Note - Tropical-Fruity & Sweet-Sour",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214813",
+              "name": "Chandon Brut",
+              "price": 8999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "228665",
+              "name": "Cherry Lipstick",
+              "price": 999,
+              "description": "Cherry Infused J.W.BLONDE , Cherry & Rosemary Infused Tanqueray Gin, Mint Leaves, Lime Juice, Cranberry Juice\n..........\nTaste Notes - Fresher, Sweet",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214774",
+              "name": "Chivas Regal 12",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214773",
+              "name": "Chivas Regal18",
+              "price": 959,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214732",
+              "name": "Classic Liit",
+              "price": 1099,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "224691",
+              "name": "Cloudy Bay Pinot Noir",
+              "price": 24999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214720",
+              "name": "Corona",
+              "price": 899,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214726",
+              "name": "Cosmopolitian",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "241109",
+              "name": "Cranberry Cooler",
+              "price": 449,
+              "description": "Cranberry juice, Fresh Lemon Juice, Fresh Mint, Simple Syrup\nTaste Notes - Fresher & Sweet-Sour",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214785",
+              "name": "The Dalmore Port Wood Reserve",
+              "price": 2399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "241104",
+              "name": "Dark Chocolate Negroni",
+              "price": 999,
+              "description": "Campari infused with Dark Bitter chocolate, House-made Orange liqueur, and Tanqueray Gin.....\n\nTaste Notes - Bitter & Sweet",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215840",
+              "name": "Dewars 15 Years",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215839",
+              "name": "Dewars 18 Years",
+              "price": 899,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214799",
+              "name": "Don Angle",
+              "price": 649,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214802",
+              "name": "Don Julio 1942",
+              "price": 100999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214796",
+              "name": "Don Julio Anejo",
+              "price": 1599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "221530",
+              "name": "Don Julio Reposado",
+              "price": 1499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240757",
+              "name": "For Love",
+              "price": 899,
+              "description": "Fresh Passion Fruit, Homemade Salted Vodka and Homemade Salted Caramel Sauce.\nTaste Notes - Sweet & Tropical-Fruity & Refreshing",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214747",
+              "name": "Fresh Lime Soda",
+              "price": 149,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "231610",
+              "name": "GLENMORANGIE THE ORIGINAL 12Y",
+              "price": 1099,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "217988",
+              "name": "GODAWAN 01 - RICH & ROUNDED",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214748",
+              "name": "Ginger Ale",
+              "price": 199,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214791",
+              "name": "Glenlivet 12",
+              "price": 999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215835",
+              "name": "Glenmorangie 14yrs The Quinta Ruban",
+              "price": 1299,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214795",
+              "name": "Godawan - 02 FRUIT & SPICE",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "224697",
+              "name": "Golden Sparrow Cellar Collection",
+              "price": 1599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214817",
+              "name": "Golden Sparrow Sangiovese Red Wine",
+              "price": 1599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214806",
+              "name": "Grey Goose",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "228749",
+              "name": "Grey Goose Altius",
+              "price": 29999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214804",
+              "name": "Haku",
+              "price": 16999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214721",
+              "name": "Heineken",
+              "price": 649,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214752",
+              "name": "Hennessy VS",
+              "price": 1449,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214760",
+              "name": "Hibiki",
+              "price": 3449,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214722",
+              "name": "Hoegaarden",
+              "price": 899,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215805",
+              "name": "Hogu",
+              "price": 899,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215829",
+              "name": "Home Made Orange Cello",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215830",
+              "name": "Homemade Lemon Cello",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215827",
+              "name": "Hyderabad 360",
+              "price": 1099,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214762",
+              "name": "Jack Daniel'S",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214816",
+              "name": "Jacobs Creeck Chardonnay",
+              "price": 1249,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214809",
+              "name": "Jacobs Creeck Shiraz",
+              "price": 1249,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214725",
+              "name": "Jager Bomb",
+              "price": 899,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214765",
+              "name": "Jagermeister Icc Cold Short",
+              "price": 799,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214763",
+              "name": "Jameson",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214764",
+              "name": "Jimbeam",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214775",
+              "name": "Johnnie Walker Black Label",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214781",
+              "name": "Johnnie Walker Blonde",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215841",
+              "name": "Johnnie Walker Red Label",
+              "price": 399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214800",
+              "name": "Jose Cuervo Gold",
+              "price": 649,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214801",
+              "name": "Jose Cuervo Silver",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "223760",
+              "name": "Kahlua",
+              "price": 399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215833",
+              "name": "Kamikaze",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214807",
+              "name": "Ketel One",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "228664",
+              "name": "Kha Lychee",
+              "price": 899,
+              "description": "House-Made Pink Gin, Blueberry-Infused Gin, In-House Strawberry Syrup, Lychee Purée, Lime Juice, Vegan Foam",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214723",
+              "name": "Kingfisher Ultra",
+              "price": 449,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "235889",
+              "name": "LAPHROAIG",
+              "price": 799,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240765",
+              "name": "Midnight Fever",
+              "price": 999,
+              "description": "House-Made Pink Gin Infused with Vanilla and Dried Albanian Peppers, Fresh Raspberry Puree, And Citrus Blend.\n.......\nTaste Notes - Spicy & Red Fruity & Salty",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215804",
+              "name": "Mimosa",
+              "price": 899,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214812",
+              "name": "Moet & Chandon BRUT IMPERIAL CHAMPAGNE",
+              "price": 34999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214729",
+              "name": "Mojito",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214776",
+              "name": "Monkey Shoulder",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214753",
+              "name": "Morpheus",
+              "price": 399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214784",
+              "name": "Old Monk Legend",
+              "price": 399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214730",
+              "name": "Old fashioned",
+              "price": 799,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "241110",
+              "name": "Pasion Oasis",
+              "price": 449,
+              "description": "Passion Fruit Puree, Fresh Orange Juice, Jalapeno sauce, simple Syrup, Tabasco\nTaste Notes - Spicy & Fruity",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "228748",
+              "name": "Patron Elato",
+              "price": 74999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "223761",
+              "name": "Patron Silver",
+              "price": 1499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215801",
+              "name": "Picante",
+              "price": 799,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241103",
+              "name": "Pink Negroni",
+              "price": 999,
+              "description": "Red wine washed with Milk, Tanqueray Gin and X Rated Liqueur Tropical liqueur.......... Tasting Note - Sweet, Bitter, Tropical",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214746",
+              "name": "Red Bull Energy Drink",
+              "price": 399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214803",
+              "name": "Roberto Cavalli",
+              "price": 1199,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214754",
+              "name": "Roku",
+              "price": 1199,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214772",
+              "name": "Royal Salutre 21",
+              "price": 2699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "241117",
+              "name": "SPL HAKAN BOOM SHOT",
+              "price": 1499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241099",
+              "name": "ST Cumumber",
+              "price": 899,
+              "description": "Fresh basil and cucumber, fresh citrus blend, Tanqueray gin. Complementary: Soda.\nTaste Notes - Fresher & Citrus & Sweet-Sour",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "237361",
+              "name": "SULA WHITE",
+              "price": 1300,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214771",
+              "name": "Sambuca",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215806",
+              "name": "Sangria",
+              "price": 799,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214749",
+              "name": "Soda",
+              "price": 100,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215832",
+              "name": "Sonnerat",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214750",
+              "name": "Sparkling Water",
+              "price": 199,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "240755",
+              "name": "Spicy Oasis",
+              "price": 899,
+              "description": "Ketel One Vodka, Fresh Passion fruit, House-Made Special jalapeño sauce and Tabasco.\n.....\nTaste Notes - Tropical & Fruity & Spicy",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214814",
+              "name": "Sula Brut",
+              "price": 8999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214761",
+              "name": "Suntory Toki",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "235887",
+              "name": "THE ARDMORE",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214792",
+              "name": "Talisker 10 YO",
+              "price": 849,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214755",
+              "name": "Tanqueray No 10",
+              "price": 949,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214793",
+              "name": "The Singleton 12YO",
+              "price": 849,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214789",
+              "name": "The Singleton 15YO",
+              "price": 1199,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214751",
+              "name": "Tonic Water",
+              "price": 199,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215854",
+              "name": "What The Fox Cabernet Sauvignon (France)",
+              "price": 13999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215849",
+              "name": "What The Fox Merlot (France)",
+              "price": 13999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214731",
+              "name": "Whisky Sour",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "215857",
+              "name": "Whispering Angel Rose Wine",
+              "price": 26999,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241101",
+              "name": "White Negroni",
+              "price": 899,
+              "description": "House-made Italian Orange-Cello and Lemon-Cello liqueurs, Martini Bianco, Tanqueray Gin\n\nTaste Notes - Bitter & Citrus",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240762",
+              "name": "Wool Agave",
+              "price": 999,
+              "description": "Pineapple And Sumac Sauce, Smoked Tequila, Martini Bianco, House-Made Agave syrup\n.....\nTaste Notes - Bitter & Smoky & Fruity & Salty",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214767",
+              "name": "Xenta Absenta",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "249444",
+              "name": "Longitude 77",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pastry",
+          "items": [
+            {
+              "id": "214696",
+              "name": "20 Layer Chocolate Cake",
+              "price": 852.5,
+              "description": "Prepared with Belgian Milk Chocolate. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214697",
+              "name": "Kataifi Ice Cream",
+              "price": 599.5,
+              "description": "Prepared with Parlines'n cream ice cream, Pistachio Crèma. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214698",
+              "name": "Mont Blanc Black Forest",
+              "price": 544.5,
+              "description": "Prepared with Cherries, Crèma, Ganache, Vanilla Ice Cream. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214699",
+              "name": "Thai Rice Pudding",
+              "price": 544.5,
+              "description": "Prepared with Coconut Ice Cream. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            },
+            {
+              "id": "214700",
+              "name": "Matcha Ras Malai Tres Leches",
+              "price": 632.5,
+              "description": "Prepared with Green Tea Foam. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": []
+            },
+            {
+              "id": "214701",
+              "name": "Tiramisu On Ice",
+              "price": 632.5,
+              "description": "Prepared with Mascarpone Cream, Cocoa, Coffee. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": []
+            },
+            {
+              "id": "214702",
+              "name": "Warm Brownie with Ice Cream",
+              "price": 599.5,
+              "description": "Prepared with Nuts, Vanilla Ice Cream, Walnut. A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": []
+            },
+            {
+              "id": "225677",
+              "name": "Chocolate Cake (500GM)",
+              "price": 950,
+              "description": "A refined confection created by our pastry team — a delicate balance of texture and sweetness for the perfect conclusion to your experience.",
+              "tags": [
+                "Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Liqeures",
+          "items": [
+            {
+              "id": "214765",
+              "name": "Jagermeister Icc Cold Short",
+              "price": 799,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214766",
+              "name": "Baileys Original",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214767",
+              "name": "Xenta Absenta",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214768",
+              "name": "Amaro",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214769",
+              "name": "Campari",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214770",
+              "name": "Aperol",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214771",
+              "name": "Sambuca",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "223760",
+              "name": "Kahlua",
+              "price": 399,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liquor",
+      "name": "Liquor",
+      "icon": "Wine",
+      "subcategories": [
+        {
+          "name": "Classic Cocktails",
+          "items": [
+            {
+              "id": "214726",
+              "name": "Cosmopolitian",
+              "price": 699,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": []
+            },
+            {
+              "id": "214727",
+              "name": "Margaritha",
+              "price": 799,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": []
+            },
+            {
+              "id": "214729",
+              "name": "Mojito",
+              "price": 699,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": []
+            },
+            {
+              "id": "214730",
+              "name": "Old fashioned",
+              "price": 799,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": []
+            },
+            {
+              "id": "214731",
+              "name": "Whisky Sour",
+              "price": 699,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": []
+            },
+            {
+              "id": "214732",
+              "name": "Classic Liit",
+              "price": 1099,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": []
+            },
+            {
+              "id": "215801",
+              "name": "Picante",
+              "price": 799,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215803",
+              "name": "Aperol Spritz",
+              "price": 899,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215804",
+              "name": "Mimosa",
+              "price": 899,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215805",
+              "name": "Hogu",
+              "price": 899,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215806",
+              "name": "Sangria",
+              "price": 799,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215825",
+              "name": "Blue Hills Ice Tea",
+              "price": 1099,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215826",
+              "name": "Bourbon Iced Tea",
+              "price": 1299,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215827",
+              "name": "Hyderabad 360",
+              "price": 1099,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215828",
+              "name": "B - 52",
+              "price": 699,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215833",
+              "name": "Kamikaze",
+              "price": 499,
+              "description": "A masterfully crafted cocktail blending premium spirits with fresh botanicals, designed to awaken the senses and set the mood for the evening.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Signature Cocktails",
+          "items": [
+            {
+              "id": "228664",
+              "name": "Kha Lychee",
+              "price": 899,
+              "description": "House-Made Pink Gin, Blueberry-Infused Gin, In-House Strawberry Syrup, Lychee Purée, Lime Juice, Vegan Foam",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "228665",
+              "name": "Cherry Lipstick",
+              "price": 999,
+              "description": "Cherry Infused J.W.BLONDE , Cherry & Rosemary Infused Tanqueray Gin, Mint Leaves, Lime Juice, Cranberry Juice\n..........\nTaste Notes - Fresher, Sweet",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214725",
+              "name": "Jager Bomb",
+              "price": 899,
+              "description": "An IGNIS signature creation — a carefully balanced cocktail with hand-selected spirits, fresh aromatics, and a dramatic, smoke-kissed finish.",
+              "tags": []
+            },
+            {
+              "id": "240755",
+              "name": "Spicy Oasis",
+              "price": 899,
+              "description": "Ketel One Vodka, Fresh Passion fruit, House-Made Special jalapeño sauce and Tabasco.\n.....\nTaste Notes - Tropical & Fruity & Spicy",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240757",
+              "name": "For Love",
+              "price": 899,
+              "description": "Fresh Passion Fruit, Homemade Salted Vodka and Homemade Salted Caramel Sauce.\nTaste Notes - Sweet & Tropical-Fruity & Refreshing",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240761",
+              "name": "Bond",
+              "price": 999,
+              "description": "Smoked J.W. Blonde, Smoked Lavender Sauce\n.....,\nTaste Notes - Smoky & Fresh & Sweety",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240762",
+              "name": "Wool Agave",
+              "price": 999,
+              "description": "Pineapple And Sumac Sauce, Smoked Tequila, Martini Bianco, House-Made Agave syrup\n.....\nTaste Notes - Bitter & Smoky & Fruity & Salty",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "240765",
+              "name": "Midnight Fever",
+              "price": 999,
+              "description": "House-Made Pink Gin Infused with Vanilla and Dried Albanian Peppers, Fresh Raspberry Puree, And Citrus Blend.\n.......\nTaste Notes - Spicy & Red Fruity & Salty",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241099",
+              "name": "ST Cumumber",
+              "price": 899,
+              "description": "Fresh basil and cucumber, fresh citrus blend, Tanqueray gin. Complementary: Soda.\nTaste Notes - Fresher & Citrus & Sweet-Sour",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241768",
+              "name": "Black Mustang",
+              "price": 899,
+              "description": "White Rum, House-Made Coffee Liqueur, House-Made Dark Chocolate Tequila, Espresso, Milk, House-Made Cherry Sauce..........\n\nTaste notes: Bitter, Sweet, Coffee",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241769",
+              "name": "Smoked & Truffle Bloody Mary",
+              "price": 899,
+              "description": "Truffle Infused Vodka, Babylon Bloody Mary Mix, Smoked Chipotle Tabasco......\n \nTaste Notes: Smoked, Spicy, Pre Dinner-After dinner",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241770",
+              "name": "Scotch Dream",
+              "price": 999,
+              "description": "Smoked J.W. BLACK LABEL, White Rum, Fresh Pineapple Juice, Fresh Mint\nFresh Lemon Juice, Angostura Bitter, House-Made Vanilla Syrup \nTop-Up Soda.....\n\nTaste notes: Fresher, Bitter, Sweet",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cognac & Brandy",
+          "items": [
+            {
+              "id": "214752",
+              "name": "Hennessy VS",
+              "price": 1449,
+              "description": "A refined aged spirit with deep, complex notes of dried fruit and spice — the signature choice for a contemplative after-dinner moment.",
+              "tags": []
+            },
+            {
+              "id": "214753",
+              "name": "Morpheus",
+              "price": 399,
+              "description": "A refined aged spirit with deep, complex notes of dried fruit and spice — the signature choice for a contemplative after-dinner moment.",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "name": "Gin",
+          "items": [
+            {
+              "id": "214754",
+              "name": "Roku",
+              "price": 1199,
+              "description": "A premium botanical gin served to your preference — the floral and herbal complexity makes it a refined choice for the discerning palate.",
+              "tags": []
+            },
+            {
+              "id": "214755",
+              "name": "Tanqueray No 10",
+              "price": 949,
+              "description": "A premium botanical gin served to your preference — the floral and herbal complexity makes it a refined choice for the discerning palate.",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "name": "Japanese/American/Irish",
+          "items": [
+            {
+              "id": "214760",
+              "name": "Hibiki",
+              "price": 3449,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214761",
+              "name": "Suntory Toki",
+              "price": 699,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214764",
+              "name": "Jimbeam",
+              "price": 499,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214763",
+              "name": "Jameson",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            },
+            {
+              "id": "214762",
+              "name": "Jack Daniel'S",
+              "price": 599,
+              "description": "A premium IGNIS creation — expertly prepared to deliver a memorable dining experience defined by quality, craft, and bold character.",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "name": "Premium Whisky'S",
+          "items": [
+            {
+              "id": "214772",
+              "name": "Royal Salutre 21",
+              "price": 2699,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214773",
+              "name": "Chivas Regal18",
+              "price": 959,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214774",
+              "name": "Chivas Regal 12",
+              "price": 699,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214775",
+              "name": "Johnnie Walker Black Label",
+              "price": 699,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214776",
+              "name": "Monkey Shoulder",
+              "price": 699,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214781",
+              "name": "Johnnie Walker Blonde",
+              "price": 499,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "215839",
+              "name": "Dewars 18 Years",
+              "price": 899,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215840",
+              "name": "Dewars 15 Years",
+              "price": 599,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215841",
+              "name": "Johnnie Walker Red Label",
+              "price": 399,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rum",
+          "items": [
+            {
+              "id": "214782",
+              "name": "Bacardi Ocho 8",
+              "price": 699,
+              "description": "A carefully selected rum carrying warm, molasses-rich notes with a smooth, lingering finish — a perfect companion for the IGNIS evening.",
+              "tags": []
+            },
+            {
+              "id": "214783",
+              "name": "Bacardi White Rum",
+              "price": 399,
+              "description": "A carefully selected rum carrying warm, molasses-rich notes with a smooth, lingering finish — a perfect companion for the IGNIS evening.",
+              "tags": []
+            },
+            {
+              "id": "214784",
+              "name": "Old Monk Legend",
+              "price": 399,
+              "description": "A carefully selected rum carrying warm, molasses-rich notes with a smooth, lingering finish — a perfect companion for the IGNIS evening.",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "name": "Single Malts",
+          "items": [
+            {
+              "id": "249444",
+              "name": "Longitude 77",
+              "price": 599,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "214785",
+              "name": "The Dalmore Port Wood Reserve",
+              "price": 2399,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214789",
+              "name": "The Singleton 15YO",
+              "price": 1199,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214791",
+              "name": "Glenlivet 12",
+              "price": 999,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214792",
+              "name": "Talisker 10 YO",
+              "price": 849,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214793",
+              "name": "The Singleton 12YO",
+              "price": 849,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214794",
+              "name": "Aberfeldy",
+              "price": 649,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "214795",
+              "name": "Godawan - 02 FRUIT & SPICE",
+              "price": 699,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": []
+            },
+            {
+              "id": "215835",
+              "name": "Glenmorangie 14yrs The Quinta Ruban",
+              "price": 1299,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "217988",
+              "name": "GODAWAN 01 - RICH & ROUNDED",
+              "price": 699,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "231610",
+              "name": "GLENMORANGIE THE ORIGINAL 12Y",
+              "price": 1099,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "235887",
+              "name": "THE ARDMORE",
+              "price": 699,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "235889",
+              "name": "LAPHROAIG",
+              "price": 799,
+              "description": "A distinguished expression of fine whisky — rich in oak, vanilla, and caramel notes, best savoured neat or on a single block of ice.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tequila",
+          "items": [
+            {
+              "id": "214796",
+              "name": "Don Julio Anejo",
+              "price": 1599,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": []
+            },
+            {
+              "id": "214799",
+              "name": "Don Angle",
+              "price": 649,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": []
+            },
+            {
+              "id": "214800",
+              "name": "Jose Cuervo Gold",
+              "price": 649,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": []
+            },
+            {
+              "id": "214801",
+              "name": "Jose Cuervo Silver",
+              "price": 599,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": []
+            },
+            {
+              "id": "214802",
+              "name": "Don Julio 1942",
+              "price": 100999,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": []
+            },
+            {
+              "id": "221530",
+              "name": "Don Julio Reposado",
+              "price": 1499,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "223761",
+              "name": "Patron Silver",
+              "price": 1499,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "228748",
+              "name": "Patron Elato",
+              "price": 74999,
+              "description": "100% agave tequila, served to your preference — earthy, citrus-bright, and best experienced as part of the IGNIS drinking culture.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vodka",
+          "items": [
+            {
+              "id": "214803",
+              "name": "Roberto Cavalli",
+              "price": 1199,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": []
+            },
+            {
+              "id": "214804",
+              "name": "Haku",
+              "price": 16999,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": []
+            },
+            {
+              "id": "214806",
+              "name": "Grey Goose",
+              "price": 699,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": []
+            },
+            {
+              "id": "214807",
+              "name": "Ketel One",
+              "price": 499,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": []
+            },
+            {
+              "id": "214808",
+              "name": "Absolut Blue",
+              "price": 449,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": []
+            },
+            {
+              "id": "228749",
+              "name": "Grey Goose Altius",
+              "price": 29999,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "229609",
+              "name": "BELVEDERE VODKA",
+              "price": 749,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "236092",
+              "name": "BELVEDERE SMOGORY FOREST",
+              "price": 850,
+              "description": "An ultra-smooth premium vodka, crystal-clear and crisp — the mark of a classic, best enjoyed ice-cold or in a signature IGNIS mix.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Red Wine",
+          "items": [
+            {
+              "id": "214817",
+              "name": "Golden Sparrow Sangiovese Red Wine",
+              "price": 1599,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            },
+            {
+              "id": "214809",
+              "name": "Jacobs Creeck Shiraz",
+              "price": 1249,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            },
+            {
+              "id": "214811",
+              "name": "Bush Ballad Shiraz",
+              "price": 1299,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            },
+            {
+              "id": "215849",
+              "name": "What The Fox Merlot (France)",
+              "price": 13999,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Champagne & Sparkling",
+          "items": [
+            {
+              "id": "214812",
+              "name": "Moet & Chandon BRUT IMPERIAL CHAMPAGNE",
+              "price": 34999,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            },
+            {
+              "id": "214813",
+              "name": "Chandon Brut",
+              "price": 8999,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            },
+            {
+              "id": "214814",
+              "name": "Sula Brut",
+              "price": 8999,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "name": "White Wine",
+          "items": [
+            {
+              "id": "214816",
+              "name": "Jacobs Creeck Chardonnay",
+              "price": 1249,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            },
+            {
+              "id": "214818",
+              "name": "Bush Ballad Sauvignon Blanc",
+              "price": 1299,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": []
+            },
+            {
+              "id": "237361",
+              "name": "SULA WHITE",
+              "price": 1300,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "215854",
+              "name": "What The Fox Cabernet Sauvignon (France)",
+              "price": 13999,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rose Wines",
+          "items": [
+            {
+              "id": "215857",
+              "name": "Whispering Angel Rose Wine",
+              "price": 26999,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "247347",
+              "name": "THE SOURCE ROSE",
+              "price": 1300,
+              "description": "A curated selection from our wine cellar — elegant, expressive, and chosen to complement the full spectrum of the IGNIS dining experience.",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Babylon Negroni Selection",
+          "items": [
+            {
+              "id": "241101",
+              "name": "White Negroni",
+              "price": 899,
+              "description": "House-made Italian Orange-Cello and Lemon-Cello liqueurs, Martini Bianco, Tanqueray Gin\n\nTaste Notes - Bitter & Citrus",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241103",
+              "name": "Pink Negroni",
+              "price": 999,
+              "description": "Red wine washed with Milk, Tanqueray Gin and X Rated Liqueur Tropical liqueur.......... Tasting Note - Sweet, Bitter, Tropical",
+              "tags": [
+                "Non-Veg"
+              ]
+            },
+            {
+              "id": "241104",
+              "name": "Dark Chocolate Negroni",
+              "price": 999,
+              "description": "Campari infused with Dark Bitter chocolate, House-made Orange liqueur, and Tanqueray Gin.....\n\nTaste Notes - Bitter & Sweet",
+              "tags": [
+                "Non-Veg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "icon": "Coffee",
+      "subcategories": [
+        {
+          "name": "Soft Beverage'S",
+          "items": [
+            {
+              "id": "214743",
+              "name": "Caned Juice",
+              "price": 149,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214744",
+              "name": "Aerated Beverage",
+              "price": 149,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214745",
+              "name": "Bottled Water",
+              "price": 99,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214746",
+              "name": "Red Bull Energy Drink",
+              "price": 399,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214747",
+              "name": "Fresh Lime Soda",
+              "price": 149,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214748",
+              "name": "Ginger Ale",
+              "price": 199,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214749",
+              "name": "Soda",
+              "price": 100,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214750",
+              "name": "Sparkling Water",
+              "price": 199,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            },
+            {
+              "id": "214751",
+              "name": "Tonic Water",
+              "price": 199,
+              "description": "A refreshing premium beverage to complement your dining experience at IGNIS.",
+              "tags": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "filters": [
+    "Veg",
+    "Non-Veg",
+    "Spicy",
+    "Alcoholic",
+    "Signature",
+    "Chef Special"
+  ]
+}

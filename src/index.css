@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #0a0a0a;
+  --color-volcanic: #121212;
+  --color-amber-glow: #ffb347;
+  --color-molten-gold: #d4af37;
+  --color-stone-dark: #1c1c1c;
+  --color-ivory: #fffff0;
+  --color-champagne: #f7e7ce;
+  
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --animate-shimmer: shimmer 2s infinite linear;
+  --animate-fade-in: fadeIn 0.5s ease-out forwards;
+  --animate-glow: glow 2s ease-in-out infinite alternate;
+
+  @keyframes shimmer {
+    from { background-position: -200% 0; }
+    to { background-position: 200% 0; }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes glow {
+    from { text-shadow: 0 0 5px rgba(255, 179, 71, 0.2); }
+    to { text-shadow: 0 0 20px rgba(255, 179, 71, 0.8); }
+  }
+}
+
+:root {
+  background-color: var(--color-charcoal);
+  color: var(--color-ivory);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom Utilities */
+.glass-panel {
+  background: rgba(28, 28, 28, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.1);
+}
+
+.rock-texture {
+  background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+  background-repeat: repeat;
+}
+
+.amber-gradient {
+  background: linear-gradient(to bottom, transparent, rgba(255, 179, 71, 0.05), transparent);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #d4af37 0%, #ffb347 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
